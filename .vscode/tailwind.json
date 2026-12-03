@@ -1,0 +1,95 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": "Define custom design tokens and theme variables in Tailwind CSS v4.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/theme"
+        }
+      ]
+    },
+    {
+      "name": "@utility",
+      "description": "Register a custom utility class in Tailwind CSS v4.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities"
+        }
+      ]
+    },
+    {
+      "name": "@variant",
+      "description": "Apply a Tailwind CSS variant inside custom CSS.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/functions-and-directives#variant-directive"
+        }
+      ]
+    },
+    {
+      "name": "@custom-variant",
+      "description": "Register a custom variant in Tailwind CSS v4.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/functions-and-directives#custom-variant-directive"
+        }
+      ]
+    },
+    {
+      "name": "@apply",
+      "description": "Inline existing Tailwind utility classes into custom CSS.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/functions-and-directives#apply-directive"
+        }
+      ]
+    },
+    {
+      "name": "@source",
+      "description": "Specify additional template source files for Tailwind CSS v4 to scan.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/functions-and-directives#source-directive"
+        }
+      ]
+    },
+    {
+      "name": "@reference",
+      "description": "Import theme variables and utilities for reference without emitting styles.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/functions-and-directives#reference-directive"
+        }
+      ]
+    },
+    {
+      "name": "@plugin",
+      "description": "Load a legacy JavaScript Tailwind CSS plugin in v4.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/functions-and-directives#plugin-directive"
+        }
+      ]
+    },
+    {
+      "name": "@config",
+      "description": "Load a legacy tailwind.config.js file in Tailwind CSS v4.",
+      "references": [
+        {
+          "name": "Tailwind CSS Docs",
+          "url": "https://tailwindcss.com/docs/functions-and-directives#config-directive"
+        }
+      ]
+    }
+  ]
+}
